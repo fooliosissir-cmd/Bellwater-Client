@@ -12,7 +12,10 @@ Choose **one** download. The full game lets you play offline as soon as you inst
 
 1. Open the APK on your phone and choose **Install**.
 2. Open **Bellwater**. If you chose the small installer, let the game files finish downloading.
-3. Choose **Play Solo**. You can play without an account or a running PC. Choose **Continue** to return to a saved character.
+3. Solo play opens automatically. Under **Create a traveler**, enter your name and choose your appearance.
+4. When loading finishes, tap **Set sail for Gullwatch**. Next time, select your saved traveler and tap **Continue**.
+
+You can play without an account or a running PC. Only the private Android version asks you to choose between **Play Solo** and **Join World**.
 
 Keep Bellwater installed. To update, install a newer signed APK over the existing app. Uninstalling or clearing app data can erase your local saves. Both public downloads are for solo play. Joining a private world requires a separate invitation from the host. Keep your personal copy private.
 
